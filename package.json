@@ -10,8 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "@types/axios": "^0.9.36",
+    "axios": "^1.12.2",
+    "lucide-react": "^0.544.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "react-draggable": "^4.5.0",
+    "tailwind-merge": "^3.3.1",
+    "xp.css": "^0.2.6"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
